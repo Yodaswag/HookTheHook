@@ -2,6 +2,7 @@
 <html lang="he" dir="rtl">
 
 <head>
+    <script src="https://ori-shriki-portfolio.vercel.app/portfolio-mute-bridge.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HookTheHook</title>
@@ -9,7 +10,6 @@
     <link rel="icon"
         href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23075372"/><path d="M14 18h36l-6 18H20z" fill="%23a5652c"/><path d="M32 13v32" stroke="%23fff2c7" stroke-width="4" stroke-linecap="round"/></svg>'>
     <link rel="stylesheet" href="css/styles.css">
-    <script>(function(){var m=false,cxs=[],els=new Set();function p(C){if(!C)return C;return function(){var c=new C();cxs.push(c);if(m&&c.suspend)c.suspend().catch(function(){});return c;};}if(window.AudioContext)window.AudioContext=p(window.AudioContext);if(window.webkitAudioContext)window.webkitAudioContext=p(window.webkitAudioContext);var OA=window.Audio;if(OA){window.Audio=function(u){var a=new OA(u);els.add(a);a.muted=m;return a;};}function apply(v){m=!!v;cxs.forEach(function(c){try{m?c.suspend():c.resume();}catch(e){}});document.querySelectorAll("audio,video").forEach(function(e){try{e.muted=m;}catch(x){}});els.forEach(function(a){try{a.muted=m;}catch(x){}});document.querySelectorAll("iframe").forEach(function(f){try{f.contentWindow&&f.contentWindow.postMessage({type:"PORTFOLIO_MUTE",muted:m},"*");}catch(x){}});}window.addEventListener("message",function(e){if(e&&e.data&&e.data.type==="PORTFOLIO_MUTE")apply(e.data.muted);});window.addEventListener("load",function(){var mo=new MutationObserver(function(){if(m)apply(true);});if(document.body)mo.observe(document.body,{childList:true,subtree:true});});})();</script>
 </head>
 
 <body>
